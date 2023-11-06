@@ -97,9 +97,12 @@ while True:
 ![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/5d61e9bd-7d24-4fcb-a817-f6cbbfcbcce9)
 - And, when the code is changed again...
 ![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/f8a2fd36-271c-427c-aed0-47d56d4e4037)
+- First, On Host-U, we ping a host in the 192.168.53.0/24 network. Specifically, we ping the 192.168.53.5 network. As the interface is not yet configured to get a reply back, we can see that packets were not received back. However, being in the same LAN network, the packets get sent successfully.
 ![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/c5f5fc91-24d9-49b2-9fd5-ca306659a524)
 - On Host U, ping a host in the internal network 192.168.60.0/24 
 ![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/e8032e00-29d4-4cef-a4de-f80a072fa917)
+- Now, on Host U, we ping a host in the internal network 192.168.60.0/24. Specifically, we ping the 192.168.60.5 network. Similar to before, we can see that no packets are received. 
+
 
 ### TASK-2(d) : Writing to the TUN Interface
 
