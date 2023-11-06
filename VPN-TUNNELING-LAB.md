@@ -84,14 +84,14 @@ while True:
 ![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/57925f19-5eb5-48b1-9afe-67d629b6aab5)
 
 
-### TASK-2(b) : Set Up the TUN Interface
+## TASK-2(b) : Set Up the TUN Interface
 
 ![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/489c0401-536e-49d6-9aca-9af021a800af)
 - Now, the **ip addr** has the changed configuration
 ![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/a765280b-9fbb-47c9-b39d-340683b75798)
 
 
-### TASK-2(c) : Read from the TUN Interface
+## TASK-2(c) : Read from the TUN Interface
 
 ![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/5f406fb6-d33c-4a12-9b67-bb543d826023)
 ![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/5d61e9bd-7d24-4fcb-a817-f6cbbfcbcce9)
@@ -104,7 +104,7 @@ while True:
 - Now, on Host U, we ping a host in the internal network 192.168.60.0/24. Specifically, we ping the 192.168.60.5 network. Similar to before, we can see that no packets are received. 
 
 
-### TASK-2(d) : Writing to the TUN Interface
+## TASK-2(d) : Writing to the TUN Interface
 
 ![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/71517179-0dd6-4167-9913-78cd06362f69)
 ![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/f33a07aa-2cd0-4c88-ae77-4f951b17688c)
