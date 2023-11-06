@@ -101,7 +101,21 @@ while True:
 - On Host U, ping a host in the internal network 192.168.60.0/24 
 ![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/e8032e00-29d4-4cef-a4de-f80a072fa917)
 
+### TASK-2(d) : Writing to the TUN Interface
 
-### TASK-2(d) : Write to the TUN Interface
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/71517179-0dd6-4167-9913-78cd06362f69)
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/f33a07aa-2cd0-4c88-ae77-4f951b17688c)
+- After Compiling...
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/e95702ba-6d3a-4909-8d4a-2dd4add4e08c)
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/ef0719c9-74a0-45be-8a17-4cfad5e9529d)
+
+- Instead of writing an IP packet to the interface, writing some arbitrary data to the interface.
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/f6bdd886-6292-4459-abb9-8ac1d0bf8485)
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/41bff9c6-eee6-4a87-b1d0-ee136afefcb3)
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/8a5cbdaf-e471-4741-a01c-1c1af10ea40e)
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/9dc1a03b-9c2f-4a35-b6c5-7cc1310ab1dc)
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/cd7681ea-e647-496c-9a1d-8574b8138fe9)
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/3b2dbbc2-80a8-4641-ba8b-86e956722519)
 
 
+# TASK-3 : SEND THE IP PACKET TO VPN SERVER THROUGH A TUNNEL 
