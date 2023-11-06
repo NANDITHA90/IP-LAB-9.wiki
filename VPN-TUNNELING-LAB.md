@@ -71,7 +71,7 @@ while True:
    time.sleep(10)
 ```
 
-### TASK-2(a) : Name of the Interface
+## TASK-2(a) : Name of the Interface
 
 ![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/3bbf79c3-1c19-4a1f-9567-abef6f109985)
 - After entering **ip addr** :
