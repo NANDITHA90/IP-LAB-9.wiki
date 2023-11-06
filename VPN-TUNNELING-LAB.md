@@ -40,4 +40,68 @@ packets.
 ![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/d4016920-6c18-40b2-825c-1e96e2d305a6)
 
 
+# TASK-2 : CREATE & CONFIGURE TUN INTERFACE
+
+**1)** Creating the TUN Interface (tun.py)
+
+```
+#!/usr/bin/env python3
+
+import fcntl
+import struct
+import os
+import time
+from scapy.all import *
+
+TUNSETIFF = 0x400454ca
+IFF_TUN   = 0x0001
+IFF_TAP   = 0x0002
+IFF_NO_PI = 0x1000
+
+# Create the tun interface
+tun = os.open("/dev/net/tun", os.O_RDWR)
+ifr = struct.pack('16sH', b'tun%d', IFF_TUN | IFF_NO_PI)
+ifname_bytes  = fcntl.ioctl(tun, TUNSETIFF, ifr)
+
+# Get the interface name
+ifname = ifname_bytes.decode('UTF-8')[:16].strip("\x00")
+print("Interface Name: {}".format(ifname))
+
+while True:
+   time.sleep(10)
+```
+
+### TASK-2(a) : Name of the Interface
+
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/3bbf79c3-1c19-4a1f-9567-abef6f109985)
+- After entering **ip addr** :
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/4b5fa7ca-271a-43a2-8ae6-1520322b92ae)
+
+- Changing the **tun.py** program to change the Interface Prefix to **my name**
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/cd96fb47-f7b2-4c3c-b189-c4c3c96babd0)
+- After Changing and Saving the changes...
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/1df9bfe1-cf1d-4a55-9410-3b4a7990f496)
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/57925f19-5eb5-48b1-9afe-67d629b6aab5)
+
+
+### TASK-2(b) : Set Up the TUN Interface
+
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/489c0401-536e-49d6-9aca-9af021a800af)
+- Now, the **ip addr** has the changed configuration
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/a765280b-9fbb-47c9-b39d-340683b75798)
+
+
+### TASK-2(c) : Read from the TUN Interface
+
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/5f406fb6-d33c-4a12-9b67-bb543d826023)
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/5d61e9bd-7d24-4fcb-a817-f6cbbfcbcce9)
+- And, when the code is changed again...
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/f8a2fd36-271c-427c-aed0-47d56d4e4037)
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/c5f5fc91-24d9-49b2-9fd5-ca306659a524)
+- On Host U, ping a host in the internal network 192.168.60.0/24 
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/e8032e00-29d4-4cef-a4de-f80a072fa917)
+
+
+### TASK-2(d) : Write to the TUN Interface
+
 
