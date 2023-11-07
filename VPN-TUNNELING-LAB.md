@@ -250,3 +250,17 @@ while True:
 
 # TASK-8 :  VPN BETWEEN PRIVATE NETWORKS
 
+- Setting Up a new environment
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/e1008e72-ec9f-4105-97a9-0afd9934f650)
+
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/c7816e55-c8aa-43c7-b48b-569798cfdde1)
+
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/231e450a-2272-4f88-8c29-361c4260dfa3)
+
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/0bd3857a-cb2d-4c4e-b714-575ed34066f3)
+
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/93613475-cf1a-4ce5-9060-1eda393511df)
+
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/361cb2f0-be63-4c12-ae6b-75fc1a322427)
+
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/7a7b1212-85ef-4253-9223-6f152e56a288)
