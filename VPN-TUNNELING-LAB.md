@@ -202,5 +202,51 @@ while True:
 - **Router**
 ![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/f9023c09-a62f-4691-a099-9fed93032eb6)
 
+- **tcpdump**
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/e42e822a-154c-4707-89ea-f45e00bd9976)
 
-# TASK-6 : Tunnel-Breaking Experiment
+- **TELNET** Command
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/ca24f3b2-79ed-48ae-a826-5d299b2d4925)
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/2343e3f1-e3ec-4ce3-9402-a2cf95a3ce23)
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/6a4e4140-058b-4cba-868b-e4a4698040a8)
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/b70e7811-9d2d-45d3-8606-43e9051817a9)
+
+- Telnet is succeeded.
+
+# TASK-6 : TUNNEL-BREAKING EXPERIMENT
+
+- Stopping the experiment
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/5ac3bd6c-2b4b-4625-8595-a3c73260f514)
+
+- The **"date"** command doesn't get typed, as we've stopped the server
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/b7c142bf-2ff0-4ceb-b818-f648bf8ce8f6)
+
+- And once we get reconnected...
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/a6e5af34-4d19-4c09-922f-6409e8f122cd)
+
+- The **"date"** command appears
+ ![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/707a4edb-bb05-4887-90a0-f89b5bd5c3e6)
+
+
+
+# TASK-7 :  ROUTING EXPERIMENT ON HOST-V
+
+- To **Delete** the **DEFAULT GATEWAY** and to add new **GATEWAY**
+
+  - Default Gateway
+  ![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/b5b7fe99-031d-44e7-960c-43c4181a60bc)
+
+  - Deleting the Default Gateway
+  ![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/0dcb662d-3131-486b-9819-a3db9b70c68e)
+
+  - Adding a new Gateway
+  ![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/2b5b4a6b-67f2-4f6e-8acb-c5e5e6e20c6e)
+
+- Closing the Component
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/6c62c925-d273-4719-959a-e7f7878974e3)
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/d2a203c6-cee4-4377-b0a3-4bfacc1a6f05)
+
+
+
+# TASK-8 :  VPN BETWEEN PRIVATE NETWORKS
+
