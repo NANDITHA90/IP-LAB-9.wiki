@@ -122,3 +122,85 @@ while True:
 
 
 # TASK-3 : SEND THE IP PACKET TO VPN SERVER THROUGH A TUNNEL 
+
+- Making changes in the **tun_server.py**
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/1cb63c30-bc6d-4a3c-ae14-f170ebc0a4ef)
+- Modifying **tun.py** to **tun_client.py** and sending data to another computer using **UDP**.
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/f52c43d8-614f-4bf3-a2d2-9835f319e05e)
+
+- Pinging to **192.168.53.5**
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/7b25139d-e096-4a8e-ab18-100612536902)
+- Checking in the **Server**
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/b916968c-0b7d-44e5-bb68-b0621a9fe5ec)
+- Received 2 Messages (10.9.0.5:49548 --> 0.0.0.0:9090)
+
+- Checking with 4 Ping Request:
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/26aa9dea-919c-4fa2-ac70-5856f7318ab4)
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/6dee1adf-5df8-4487-812b-140c03097417)
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/a55135f5-6e72-4acc-be3a-b9742b2e1616)
+
+**The Tunnel worked, as the (ip)packets are put inside the UDP Payload and is received by the server**
+
+### Ultimate Goal : Access the Hosts inside private network (192.168.60.0/24)
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/94dcc0ad-bb37-43c6-ac7b-20d4adf8fc24)
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/d6a5ad00-d51e-453a-83ac-bd302fbd159d)
+
+
+
+# TASK-4 : SET UP THE VPN SERVER
+
+- Modifying the **tun_server.py** 
+  - To create the TUN Interface
+  - To get data from the socket interface, treat the received data as an IP Packet
+  - To write the packet to the TUN Interface
+ 
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/22089b06-2cc6-48cb-b41b-703e74c6ea26)
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/f81d3e65-13a8-4242-8851-ca67dc4c66ba)
+
+- Now, we have Configured and Created the TUN Interface, and also we can get data from the UDP Tunnel and then we get the data as a IP Packet and write the IP Packet for the interface.
+
+- On the Client, we are adding configure and routing.
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/80055a1b-8032-47bd-9e07-23b725c3a21d)
+
+- On the Host-V side, it's Sniffing
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/7bcf2b82-d8f0-49f9-aae8-aaea005ae27e)
+
+- Now we are pinging from **Host-U** to **192.168.60.5** and the Requests are received **via the tunnel (0.0.0.0:9090)**
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/983dc268-ff11-416b-b02f-908b74a85b28)
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/9a646241-cbf6-4af1-b3b2-76b8e7041439)
+- We can observe in the **Host-V**, both the **Request and Reply** are processed.
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/0d94e0e5-3a17-464e-ac35-46b00b9491ca)
+
+
+# TASK-5 : HANDLING TRAFFIC IN BOTH DIRECTION
+
+- Modifying the **tun_server.py** 
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/580c7c38-ecf8-4461-bad8-6ac08b8ccad3)
+- Modifying the **tun_client.py**
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/14e6d4aa-315b-4a29-b61d-57bc9833fdd0)
+
+- At the **Server side**, **Sniffing**..
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/16dc02c7-f5db-40ba-8685-3bb452b1ae2a)
+- While ping, we get reply from the other side too.. (Message : **2 packets received**)
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/dd49a170-db50-4578-a047-e61601b95953)
+- **Server Side**
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/cf95bc58-64ab-4a44-9005-a3ed3d94611a)
+
+- The Packet gets Transferred from **Host-U (192.168.53.99)** to **Host-V (192.168.60.5)** in the **private network** via the **Tunnel**.
+
+- Here, we can observe that the request is received and the reply has been sent back to the source.
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/2d42b5a6-b07e-4ff7-9bf2-77007248a6ce)
+
+- For more Detailed Packet Flow 
+  - **tun_server.py**
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/cfe16a74-30d2-4d22-907b-146b21c203c5)
+  - **tun_client.py**
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/d72df696-d7f9-4ed3-9fcf-637ee50a5399)
+
+- **Host-U**
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/fc9df895-6e7b-4df2-a10b-b495a46de398)
+- **Router**
+![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/f9023c09-a62f-4691-a099-9fed93032eb6)
+
+
+# TASK-6 : Tunnel-Breaking Experiment
