@@ -265,4 +265,6 @@ while True:
 
 ![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/7a7b1212-85ef-4253-9223-6f152e56a288)
 
+- As the connection is ready, applying telnet from Host V to Host U to see a connection being established which shows the Tunnel was configured properly:
+
 ![image](https://github.com/NANDITHA90/IP-LAB-9/assets/85455463/cf441302-de81-44b4-8484-790ced5a9b31)
